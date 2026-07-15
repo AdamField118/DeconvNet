@@ -1,0 +1,15 @@
+name: sn2025_cpu
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python 
+  - numpy
+  - scipy
+  - matplotlib
+  - jax
+  - optax
+  - flax
+  - galsim
+  - tqdm
+  - numba
